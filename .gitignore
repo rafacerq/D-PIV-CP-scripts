@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# data and outputs (the dataset is distributed at https://doi.org/10.25824/redu/7D9GEC)
+*.npz
+*.png
+*.mp4
+*.csv
+figures_*/
+phase_average_*/
+probes/
