@@ -61,6 +61,9 @@ python polar_components.py  DATA/Water-Mean/test_900rpm_2200kgh_enc_00 --region 
 
 ## Conventions
 
+The full list of variables (shape, type, unit and description) is in
+[`DATA_DICTIONARY.md`](DATA_DICTIONARY.md).
+
 - `X`, `Y` in mm, origin at the impeller center, x to the right, y upwards.
 - The impeller rotates clockwise. The meaning of `angle` is given in the text field
   `angle_convention` stored in every NPZ file.
