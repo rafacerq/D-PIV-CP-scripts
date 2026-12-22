@@ -9,7 +9,7 @@ Usage:
     python phase_average_rotating.py <case_folder> [--phase DEG] [--tol DEG]
 
 Example:
-    python phase_average_rotating.py PIV_EPIC_v2/Oil-Mean-and-Snapshots/testoil_RT_600rpm_900kgh --phase 0
+    python phase_average_rotating.py DATA/Oil-Mean-and-Snapshots/testoil_RT_600rpm_900kgh --phase 0
 
 Outputs: phase_average_rotating/<case>_phase_<phase>.npz and .png
 (the NPZ stores the fields on the impeller-frame grid, as in the snapshot files)

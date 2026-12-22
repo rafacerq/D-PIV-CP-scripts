@@ -8,7 +8,7 @@ Usage:
     python plot_snapshots_rotating.py <case_folder> [--every N]
 
 Example:
-    python plot_snapshots_rotating.py PIV_EPIC_v2/Water-Snapshots/test_RT_900rpm_2200_kgh --every 10
+    python plot_snapshots_rotating.py DATA/Water-Snapshots/test_RT_900rpm_2200_kgh --every 10
 
 Figures: figures_rotating/<case>/snapshot_NNNNNN.png
 """

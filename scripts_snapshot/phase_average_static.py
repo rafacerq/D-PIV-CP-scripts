@@ -8,7 +8,7 @@ Usage:
     python phase_average_static.py <case_folder> [--phase DEG] [--tol DEG]
 
 Example:
-    python phase_average_static.py PIV_EPIC_v2/Oil-Mean-and-Snapshots/testoil_RT_600rpm_900kgh --phase 0
+    python phase_average_static.py DATA/Oil-Mean-and-Snapshots/testoil_RT_600rpm_900kgh --phase 0
 
 Outputs: phase_average_static/<case>_phase_<phase>.npz and .png
 """

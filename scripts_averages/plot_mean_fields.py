@@ -14,7 +14,7 @@ Usage:
     python plot_mean_fields.py <case_folder>
 
 Example:
-    python plot_mean_fields.py PIV_EPIC_v2/Water-Mean/test_900rpm_2200kgh_enc_00
+    python plot_mean_fields.py DATA/Water-Mean/test_900rpm_2200kgh_enc_00
 
 Figures: figures_mean/<case>_<region>.png
 """

@@ -10,7 +10,7 @@ Usage:
     python probe_values.py <case_folder> <x_mm> <y_mm>
 
 Example:
-    python probe_values.py PIV_EPIC_v2/Water-Snapshots/test_RT_900rpm_2200_kgh 0 -40
+    python probe_values.py DATA/Water-Snapshots/test_RT_900rpm_2200_kgh 0 -40
 
 Outputs (in probes/):
     <case>_x<x>_y<y>.csv   one line per snapshot:

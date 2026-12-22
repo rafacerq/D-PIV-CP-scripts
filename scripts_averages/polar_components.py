@@ -13,7 +13,7 @@ Usage:
     python polar_components.py <case_folder> [--region impeller|complete|volute]
 
 Example:
-    python polar_components.py PIV_EPIC_v2/Water-Mean/test_900rpm_2200kgh_enc_00 --region complete
+    python polar_components.py DATA/Water-Mean/test_900rpm_2200kgh_enc_00 --region complete
 
 Figure: figures_polar/<case>_<region>.png
 """

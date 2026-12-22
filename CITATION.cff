@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use these scripts or the D-PIV-CP dataset, please cite the data descriptor below."
+title: "D-PIV-CP example scripts"
+type: software
+authors:
+  - family-names: Perissinotto
+    given-names: Rodolfo M.
+  - family-names: Fonseca
+    given-names: William D. P.
+  - family-names: Cerqueira
+    given-names: Rafael F. L.
+  - family-names: Monte Verde
+    given-names: William
+  - family-names: Franklin
+    given-names: Erick M.
+  - family-names: Castro
+    given-names: Marcelo S.
+repository-code: "https://github.com/XXXXX/D-PIV-CP"
+preferred-citation:
+  type: article
+  title: "Descriptor: Dataset of encoder-synchronized and time-resolved PIV velocity fields for water and mineral oil flows in a transparent centrifugal pump (D-PIV-CP)"
+  authors:
+    - family-names: Perissinotto
+      given-names: Rodolfo M.
+    - family-names: Fonseca
+      given-names: William D. P.
+    - family-names: Cerqueira
+      given-names: Rafael F. L.
+    - family-names: Monte Verde
+      given-names: William
+    - family-names: Franklin
+      given-names: Erick M.
+    - family-names: Castro
+      given-names: Marcelo S.
+  journal: "IEEE Data Descriptions"
+  publisher:
+    name: "IEEE"
+  year: XXXXX
+  volume: XXXXX
+  doi: "XXXXX"
+references:
+  - type: dataset
+    title: "D-PIV-CP: PIV velocity fields for water and mineral oil flows in a transparent centrifugal pump"
+    doi: "10.25824/redu/7D9GEC"
+    publisher:
+      name: "UNICAMP Research Data Repository (REDU)"

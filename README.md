@@ -18,6 +18,11 @@ pip install -r requirements.txt
 Download the NPZ files from the dataset record (<https://doi.org/10.25824/redu/7D9GEC>).
 In the examples below, `DATA` is the folder where the dataset was extracted.
 
+The scripts read **version 2** of the NPZ files. In this version the variables were unified
+across all subsets (water, oil, axial planes, time-resolved and averaged fields): same names,
+units stored in each file, coordinates centered on the impeller and `NaN` for invalid values.
+The data are distributed under the license stated in the dataset record.
+
 ## Time-resolved instantaneous fields – `scripts_snapshot/`
 
 Each file `results_complete_NNNNNN.npz` is one velocity field (700 Hz), stored in the
