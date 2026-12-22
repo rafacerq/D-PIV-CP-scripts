@@ -29,7 +29,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 # reference line of angle = 0 (see 'angle_convention' in the files):
-#   water: a blade root lies on the negative y axis
+#   water: a blade tip touches the negative y axis
 #   oil:   a blade tip is at (-9, -55) mm, close to the tip of the volute tongue;
 #          the line goes from the impeller center to that blade tip
 REFERENCE_LINE = {'water': ([0, 0], [0, -80]),

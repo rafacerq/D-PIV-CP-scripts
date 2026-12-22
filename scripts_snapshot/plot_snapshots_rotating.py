@@ -51,7 +51,7 @@ for f in files[::args.every]:
               transform=Affine2D().rotate_deg(angle) + ax.transData)   # rotate the impeller image
     q = ax.quiver(X, Y, U, V, np.hypot(U, V), cmap='viridis', clim=(0, vmax),
                   angles='xy', scale_units='xy', scale=scale, width=0.002)
-    ax.plot([0, 0], [0, -80], 'b-', lw=2)     # angle = 0 -> a blade root lies on this line
+    ax.plot([0, 0], [0, -80], 'b-', lw=2)     # angle = 0 -> a blade tip touches this line
     ax.plot(0, 0, 'r+', ms=12, mew=2)
 
     fig.colorbar(q, ax=ax, label='|W| [m/s]', shrink=0.85)

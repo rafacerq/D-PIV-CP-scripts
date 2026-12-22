@@ -73,7 +73,7 @@ for ax, (label, field, cmap, vmin, vmax_) in zip(axs.flat[1:], phase_panels(stat
 for ax in axs.flat:
     ax.imshow(blades, origin='lower', extent=extent,
               transform=Affine2D().rotate_deg(args.phase) + ax.transData)
-    ax.plot([0, 0], [0, -80], 'b-', lw=1.5)   # angle = 0 -> a blade root lies on this line
+    ax.plot([0, 0], [0, -80], 'b-', lw=1.5)   # angle = 0 -> a blade tip touches this line
     ax.plot(0, 0, 'r+', ms=10, mew=2)
     ax.set_aspect('equal')
     ax.set_xlim(-62, 62)
