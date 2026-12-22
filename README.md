@@ -68,6 +68,17 @@ python polar_components.py  DATA/Water-Mean/test_900rpm_2200kgh_enc_00 --region 
   `json.loads(str(np.load(file)['units']))`.
 - Invalid values are `NaN`.
 
+## Acknowledgements
+
+We gratefully acknowledge the support of EPIC - Energy Production Innovation Center, hosted by
+the University of Campinas (UNICAMP) and sponsored by FAPESP – The São Paulo Research Foundation
+(Process Number 2017/15736-3). We also thank FAPESP for providing the PIV system used in this
+research through the Multi-User Equipment program (Process Number 2019/20870-6). We acknowledge
+the support and funding from Equinor Brazil and the support of ANP (Brazil's National Oil,
+Natural Gas and Biofuels Agency) through the R&D levy regulation. The acknowledgments are also
+extended to Center for Energy and Petroleum Studies (CEPETRO), School of Mechanical Engineering
+(FEM), and Artificial Lift and Flow Assurance Research Group (ALFA).
+
 ## AI assistance
 
 The scripts were updated, and this documentation was written, with the support of Claude
