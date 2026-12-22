@@ -18,10 +18,7 @@ pip install -r requirements.txt
 Download the NPZ files from the dataset record (<https://doi.org/10.25824/redu/7D9GEC>).
 In the examples below, `DATA` is the folder where the dataset was extracted.
 
-The scripts read **version 2** of the NPZ files. In this version the variables were unified
-across all subsets (water, oil, axial planes, time-resolved and averaged fields): same names,
-units stored in each file, coordinates centered on the impeller and `NaN` for invalid values.
-The data are distributed under the license stated in the dataset record.
+The scripts read the NPZ files of the dataset.
 
 ## Time-resolved instantaneous fields – `scripts_snapshot/`
 
@@ -75,6 +72,13 @@ python polar_components.py  DATA/Water-Mean/test_900rpm_2200kgh_enc_00 --region 
 
 The scripts were updated, and this documentation was written, with the support of Claude
 (Anthropic). All code and text were reviewed by the authors.
+
+## License
+
+The scripts are distributed under the
+[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)
+(see `LICENSE`): they can be used, modified and shared for noncommercial purposes, but not sold
+or used commercially. The data are distributed under the license stated in the dataset record.
 
 ## Citation
 
